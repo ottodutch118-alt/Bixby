@@ -1,0 +1,11 @@
+﻿# YANGI SO'ZLAR: o'zingiz qo'shadigan so'zlar shu faylga yoziladi (boshqa fayllarga tegmasdan).
+# Har qator yuqoridagi fayllardagi bilan bir xil formatda. Boshidagi # ni olib tashlasangiz, qator ishlaydi.
+# O'zgartirgach yordamchiga  yangila  deb yozing.
+
+ Yangi dastur:        chrome | xrom| google
+ Yangi dastur:        steam, стим | steam | steam
+ Yangi buyruq so'zi:  och: ochgin, ochvor
+ Yangi uyg'otuvchi:   uygotuvchi: bixbiy, byksbi
+ Yangi fayl turi:     musiqa: mp3, wav
+ Yangi fayl turi:     fayl:html , jpg , png , pdf , txt , py
+
